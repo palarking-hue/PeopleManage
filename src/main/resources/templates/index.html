@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>人员管理</title>
+</head>
+<body>
+    <h1>人员管理</h1>
+
+    <h2>添加人员</h2>
+    <form id="addForm">
+        <label>姓名: <input type="text" id="name" required></label><br>
+        <label>年龄: <input type="number" id="age" required></label><br>
+        <button type="submit">添加</button>
+    </form>
+
+    <h2>人员列表</h2>
+    <button id="listBtn">遍历人员</button>
+    <ul id="personList"></ul>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
